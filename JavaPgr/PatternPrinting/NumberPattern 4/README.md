@@ -1,0 +1,22 @@
+\#Number Pattern 
+
+
+
+\### 📌 Problem Statement
+
+Write a Java Program to print following pattern.
+
+
+\### 📥 Sample Output
+
+```text
+Enter a Range :
+5
+Pattern Printting
+5 5 5 5 5
+4 4 4 4
+3 3 3
+2 2
+1
+
+
