@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class NumberPattern
+class StarPattern
 {
   public static void main(String args[])
   {
@@ -18,7 +18,7 @@ class NumberPattern
 	{
 		for(int j=1;j<=i;j++)
 		{
-			System.out.print(i);
+			System.out.print("* ");
 		}
 		System.out.println();
 	}

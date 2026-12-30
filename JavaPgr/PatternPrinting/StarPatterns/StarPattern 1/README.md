@@ -1,4 +1,4 @@
-\#Number Pattern 
+\#Star Pattern 
 
 
 
@@ -13,9 +13,11 @@ Write a Java Program to print following pattern.
 Enter a Range :
 5
 Pattern Printting
-1
-2 2
-3 3 3
-4 4 4 4
-5 5 5 5 5
+*
+* *
+* * *
+* * * *
+* * * * *
+
+
 
